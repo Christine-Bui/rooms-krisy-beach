@@ -56,8 +56,8 @@ This repository preserves **`beach`**, an interactive 3D voxel beach scene origi
 | File | Format | Description |
 | :--- | :---: | :--- |
 | **[`index.html`](./index.html)** | HTML / Web | Lightweight interactive 3D viewer powered by Google `<model-viewer>`. |
-| **[`krisy_beach.glb`](./krisy_beach.glb)** | `.glb` | Standalone binary 3D model ready for web viewers, Blender, or Unity. |
-| **[`krisy_beach.zip`](./krisy_beach.zip)** | `.zip` | Complete Rooms.xyz export archive containing original room assets and click-trigger scripts. |
+| **[`krisy-beach.glb`](./krisy_beach.glb)** | `.glb` | Standalone binary 3D model ready for web viewers, Blender, or Unity. |
+| **[`krisy-beach.zip`](./krisy_beach.zip)** | `.zip` | Complete Rooms.xyz export archive containing original room assets and click-trigger scripts. |
 | **[`beach_thumbnail.png`](./beach_thumbnail.png)** | `.png` | Original Rooms.xyz screenshot preview of the 3D space. |
 
 ---
